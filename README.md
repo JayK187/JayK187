@@ -1,16 +1,21 @@
 ## Hi there 👋
+MCA Student | Aspiring Data Analyst
 
-<!--
-**JayK187/JayK187** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an MCA student passionate about building real-world applications and improving my problem-solving skills.  
+Currently focusing on Java, Python, SQL, and in the field of Data Science.
 
-Here are some ideas to get you started:
+### Skills
+- Languages: Java, Python, SQL.
+- Web: HTML, CSS, JavaScript, JSP, Servlets, JDBC.
+- Database: MySQL, Oracle.
+- Tools: Git, GitHub, VS Code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###  Projects
+- **News API Web App**
+  - Built using JavaScript and React
+  - Fetches real-time news using public API
+  - Focused on API handling and UI rendering
+
+- **Employee Management System**
+  - Java, JSP, Servlets, JDBC, MySQL.
+  - CRUD operations with MVC architecture.

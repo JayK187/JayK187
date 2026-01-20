@@ -11,6 +11,12 @@ Currently focusing on Java, Python, SQL, and in the field of Data Science.
 - Tools: Git, GitHub, VS Code.
 
 ###  Projects
+
+- **Bank-Loan-EDA-Excel**
+  - Examined missing value treatment, outlier detection, and validation.
+  - Conducted univariate, bivariate, and segmented analysis.
+  - Identified assess loan default risk and repayment behavior.
+
 - **News API Web App**
   - Built using JavaScript and React
   - Fetches real-time news using public API
